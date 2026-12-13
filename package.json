@@ -1,0 +1,17 @@
+{
+  "name": "sgt-website",
+  "private": true,
+  "type": "module",
+  "description": "Sustainability Globe Technologies website with a Supabase-backed enquiry form.",
+  "scripts": {
+    "build": "echo 'Static site: nothing to build (pages are in public/)'",
+    "dev": "node dev/dev-server.mjs",
+    "dev:real": "node --env-file=.env dev/dev-server.mjs --real"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.6"
+  },
+  "devDependencies": {
+    "smtp-server": "^3.21.11"
+  }
+}
